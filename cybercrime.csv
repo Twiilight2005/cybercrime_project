@@ -1,0 +1,6 @@
+City,Crime_Type,Amount,Time_of_Crime,Victim_Age_Group,Transaction_Mode,Bank_Type,Day_of_Week,Month,Hour,Location
+Chennai,Online Fraud,50000,Night,26-35,UPI,Private Bank,Monday,2,22,Tambaram
+Coimbatore,ATM Fraud,20000,Morning,36-50,ATM,Public Bank,Tuesday,3,10,Erode
+Madurai,UPI Scam,15000,Evening,18-25,UPI,Payment Bank,Friday,5,18,Dindigul
+Salem,Phishing Attack,30000,Afternoon,26-35,Net Banking,Private Bank,Wednesday,6,14,Erode
+Tirunelveli,OTP Fraud,25000,Night,36-50,Mobile Wallet,Public Bank,Sunday,7,21,Thoothukudi
